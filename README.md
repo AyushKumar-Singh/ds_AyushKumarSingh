@@ -78,8 +78,8 @@ ds_AyushKumarSingh/
 
 | Notebook | Description | Link |
 |---------|-------------|------|
-| notebook_1.ipynb | Cleaning, preprocessing, EDA | [Add Your Link] |
-| notebook_2.ipynb | Deep analysis & insights | [Add Your Link] |
+| notebook_1.ipynb | Cleaning, preprocessing, EDA | Drive Link |
+| notebook_2.ipynb | Deep analysis & insights | Drive Link |
 
 ---
 
