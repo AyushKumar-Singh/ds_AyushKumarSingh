@@ -1,0 +1,16 @@
+Metric,Value
+Total Trades Analyzed,211218
+Date Range,2023-05-01 00:00:00 to 2025-05-01 00:00:00
+Fear Period Trades,61837
+Greed Period Trades,50303
+Overall Win Rate (%),41.12
+Fear Win Rate (%),42.08
+Greed Win Rate (%),38.48
+Fear Avg PnL ($),54.29
+Greed Avg PnL ($),42.74
+Fear Total PnL ($),3357155.44
+Greed Total PnL ($),2150129.27
+Unique Traders,32
+Profitable Traders,29
+Whale Traders,4
+PnL Statistical Significance,No
